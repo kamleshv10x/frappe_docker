@@ -52,7 +52,7 @@ jobs:
         run: docker build -t my-erpnext-app:latest .
 
       - name: Push Docker image
-        uses: docker/login-action@v2
+        uses: docker/login-action@v4
         with:
           username: ${{ secrets.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PASSWORD }}
